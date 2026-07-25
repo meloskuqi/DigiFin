@@ -19,7 +19,7 @@ export const modules = [
       'Ky modul ju ndihmon të vendosni rregull në financat e biznesit tuaj: nga ndarja e financave personale nga ato të biznesit, deri te evidentimi i të hyrave, shpenzimeve dhe dokumentacionit financiar. Themeli i çdo biznesi të qëndrueshëm fillon me organizim të mirë financiar.',
     videoUrl: 'https://drive.google.com/file/d/1vYxprz_E03zUNupxzADOUhvmbNHFjshA/view?usp=drive_link',
     pdfUrl: 'https://www.yellow-rks.com/wp-content/uploads/2026/07/Trajnimi_Organizimi_Financiar_i_Biznesit_OJQ_Yellow.pdf',
-    worksheetUrl: 'WORKSHEET_LINK_MODULE_1',
+    worksheetUrl: 'https://docs.google.com/spreadsheets/d/1qKKIz_GmHmFiVaP83VyNNaVf9KFrnVX1/export?format=xlsx',
     outcomes: [
       'Ndani financat personale nga financat e biznesit',
       'Evidentoni të hyrat dhe shpenzimet në mënyrë të rregullt',
@@ -37,7 +37,7 @@ export const modules = [
       'Mësoni si të llogaritni me saktësi koston e produkteve dhe shërbimeve tuaja, të kuptoni fitimin real dhe të vendosni çmime që garantojnë qëndrueshmëri. Ky modul ju jep mjetet praktike për vendime çmimesh të bazuara në numra, jo në hamendje.',
     videoUrl: 'https://drive.google.com/file/d/1pGYSOxuie8eLQ0XW-AsXQwKeqrymU9AC/view?usp=drive_link',
     pdfUrl: 'https://www.yellow-rks.com/wp-content/uploads/2026/07/Moduli_2_Llogaritja_e_Fitimit_dhe_Vendosja_e_Cmimeve.pdf',
-    worksheetUrl: 'WORKSHEET_LINK_MODULE_2',
+    worksheetUrl: 'https://docs.google.com/spreadsheets/d/1ke15IbXnixjEeB634MSyLSC7dBYtP8YU/export?format=xlsx',
     outcomes: [
       'Llogaritni koston totale të produktit ose shërbimit tuaj',
       'Kuptoni dallimin mes të hyrave, kostos dhe fitimit real',
